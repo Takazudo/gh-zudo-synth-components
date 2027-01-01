@@ -7,3 +7,5 @@ packages: ["doc"]
 minimumReleaseAge: 0
 allowBuilds:
   esbuild: true
+trustPolicyExclude:
+  - '@takazudo/*'
